@@ -1,0 +1,15 @@
+@PACKAGE_INIT@
+
+set(moccp_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/../../include") 
+set(moccp_LIBRARY_DIRS "${CMAKE_CURRENT_LIST_DIR}/..")
+# set(moccp_DEFINITIONS "@PACKAGE_DEFINITIONS@")
+
+# 导出包含目录变量 
+set(moccp_INCLUDE_DIRS ${moccp_INCLUDE_DIRS} CACHE INTERNAL "Include directories for moccp") 
+# 导出库目录变量 
+set(moccp_LIBRARY_DIRS ${moccp_LIBRARY_DIRS} CACHE INTERNAL "Library directories for moccp")
+
+include(CMakeFindDependencyMacro)
+include("${CMAKE_CURRENT_LIST_DIR}/moccpTargets.cmake")
+
+set(moccp_FOUND TRUE)

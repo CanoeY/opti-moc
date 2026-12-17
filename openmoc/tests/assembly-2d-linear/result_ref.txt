@@ -1,0 +1,100 @@
+[  TITLE  ]  *******************************************************************
+[  TITLE  ]            Simulating the OECD's C5G7 Benchmark Problem...          
+[  TITLE  ]  *******************************************************************
+[  NORMAL ]  Defining material properties...
+[  NORMAL ]  Creating materials...
+[  NORMAL ]  Creating cells...
+[  NORMAL ]  Creating lattices...
+[  NORMAL ]  Creating CMFD mesh...
+[  NORMAL ]  Creating geometry...
+[  NORMAL ]  Using a [1 1 1] inner domain structure for track laydown.
+[  NORMAL ]  Initializing flat source regions...
+[  NORMAL ]  Initializing the track generator...
+[  NORMAL ]  CPUs on rank 0 process: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+[  NORMAL ]  ...  17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 
+[  NORMAL ]  Initializing 2D tracks...
+[  NORMAL ]  Initializing 2D tracks reflections...
+[  NORMAL ]  Initializing 2D tracks array...
+[  NORMAL ]  Ray tracing for 2D track segmentation...
+[  NORMAL ]  Progress Segmenting 2D tracks: 0.00 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 10.00 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 20.00 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 30.00 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 40.00 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 50.00 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 60.00 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 70.00 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 79.99 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 89.99 %
+[  NORMAL ]  Progress Segmenting 2D tracks: 100.00 %
+[  NORMAL ]  Initializing FSR lookup vectors
+[  NORMAL ]  Total number of FSRs 11560
+[  NORMAL ]  Initializing MOC eigenvalue solver...
+[  NORMAL ]  Initializing solver arrays...
+[  NORMAL ]  Centering segments around FSR centroid...
+[  NORMAL ]  Max linear constant storage per domain =   1.94 MB
+[  NORMAL ]  Generating linear expansion coefficients
+[  NORMAL ]  Progress Initializing linear source constant components: 0.00 %
+[  NORMAL ]  Progress Initializing linear source constant components: 10.00 %
+[  NORMAL ]  Progress Initializing linear source constant components: 20.00 %
+[  NORMAL ]  Progress Initializing linear source constant components: 30.00 %
+[  NORMAL ]  Progress Initializing linear source constant components: 40.00 %
+[  NORMAL ]  Progress Initializing linear source constant components: 50.00 %
+[  NORMAL ]  Progress Initializing linear source constant components: 60.00 %
+[  NORMAL ]  Progress Initializing linear source constant components: 70.00 %
+[  NORMAL ]  Progress Initializing linear source constant components: 79.99 %
+[  NORMAL ]  Progress Initializing linear source constant components: 89.99 %
+[  NORMAL ]  Progress Initializing linear source constant components: 100.00 %
+[  NORMAL ]  Linear expansion coefficient generation complete
+[  NORMAL ]  Max boundary angular flux storage per domain =  14.68 MB
+[  NORMAL ]  Max scalar flux storage per domain =   1.29 MB
+[  NORMAL ]  Max linear flux storage per domain =   1.94 MB
+[  NORMAL ]  Max source storage per domain =   0.65 MB
+[  NORMAL ]  Max linear source storage per domain =   1.94 MB
+[  NORMAL ]  Number of azimuthal angles = 64
+[  NORMAL ]  Azimuthal ray spacing = 0.020000
+[  NORMAL ]  Number of polar angles = 6
+[  NORMAL ]  Source type = Linear
+[  NORMAL ]  MOC transport undamped
+[  NORMAL ]  CMFD acceleration: OFF
+[  NORMAL ]  Using 32 threads
+[  NORMAL ]  Computing the eigenvalue...
+[  NORMAL ]  Iteration 0:  k_eff = 0.894835   res = 8.324E-02  delta-k (pcm) =
+[  NORMAL ]  ...  -10516 D.R. = 0.0832
+[  NORMAL ]  Iteration 1:  k_eff = 0.898720   res = 3.650E-02  delta-k (pcm) =
+[  NORMAL ]  ...  388 D.R. = 0.4385
+[  NORMAL ]  Iteration 2:  k_eff = 0.882717   res = 5.809E-03  delta-k (pcm) =
+[  NORMAL ]  ...  -1600 D.R. = 0.1592
+[  NORMAL ]  Iteration 3:  k_eff = 0.862696   res = 7.554E-03  delta-k (pcm) =
+[  NORMAL ]  ...  -2002 D.R. = 1.3003
+[  NORMAL ]  Iteration 4:  k_eff = 0.837584   res = 5.156E-03  delta-k (pcm) =
+[  NORMAL ]  ...  -2511 D.R. = 0.6826
+[  NORMAL ]  Iteration 5:  k_eff = 0.811744   res = 5.335E-03  delta-k (pcm) =
+[  NORMAL ]  ...  -2583 D.R. = 1.0346
+[  NORMAL ]  Iteration 6:  k_eff = 0.787365   res = 5.254E-03  delta-k (pcm) =
+[  NORMAL ]  ...  -2437 D.R. = 0.9849
+[  NORMAL ]  Iteration 7:  k_eff = 0.766338   res = 5.235E-03  delta-k (pcm) =
+[  NORMAL ]  ...  -2102 D.R. = 0.9964
+[  NORMAL ]  Iteration 8:  k_eff = 0.749766   res = 5.138E-03  delta-k (pcm) =
+[  NORMAL ]  ...  -1657 D.R. = 0.9814
+[  NORMAL ]  Iteration 9:  k_eff = 0.738261   res = 4.963E-03  delta-k (pcm) =
+[  NORMAL ]  ...  -1150 D.R. = 0.9659
+[ WARNING ]  Unable to converge the source distribution
+[  TITLE  ]  *******************************************************************
+[  TITLE  ]                             TIMING REPORT                           
+[  TITLE  ]  *******************************************************************
+[  RESULT ]  Total Track Generation & Segmentation Time...........9.8628E-01 sec
+[  RESULT ]  Total time to solution...............................2.4894E+00 sec
+[  RESULT ]    Solver initialization..............................1.9058E-01 sec
+[  RESULT ]    Transport Sweep....................................2.2340E+00 sec
+[  RESULT ]  Integration time by segment-group-thread (sweep).....3.0364E-08 sec
+[  RESULT ]  Integration time by segment-group-thread (total).....3.3835E-08 sec
+[SEPARATOR]  -------------------------------------------------------------------
+[  RESULT ]             # tracks          # segments          # FSRs
+[SEPARATOR]  -------------------------------------------------------------------
+[  RESULT ]               43684             5605648             11560           
+[  RESULT ]  ...   
+[SEPARATOR]  -------------------------------------------------------------------
+[  TITLE  ]  *******************************************************************
+[  TITLE  ]                               Finished                             
+[  TITLE  ]  *******************************************************************

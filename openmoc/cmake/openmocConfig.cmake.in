@@ -1,0 +1,18 @@
+@PACKAGE_INIT@
+
+set(openmoc_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/../../include") 
+set(openmoc_LIBRARY_DIRS "${CMAKE_CURRENT_LIST_DIR}/..")
+# set(openmoc_DEFINITIONS "@PACKAGE_DEFINITIONS@")
+set(openmoc_LIBRARIES "openmoc")
+
+# 导出包含目录变量 
+set(openmoc_INCLUDE_DIRS ${openmoc_INCLUDE_DIRS} CACHE INTERNAL "Include directories for openmoc") 
+# 导出库目录变量 
+set(openmoc_LIBRARY_DIRS ${openmoc_LIBRARY_DIRS} CACHE INTERNAL "Library directories for openmoc")
+# 导出库文件变量 
+set(openmoc_LIBRARIES ${openmoc_LIBRARIES} CACHE INTERNAL "Libraries for openmoc")
+
+include(CMakeFindDependencyMacro)
+include("${CMAKE_CURRENT_LIST_DIR}/openmocTargets.cmake")
+
+set(openmoc_FOUND TRUE)

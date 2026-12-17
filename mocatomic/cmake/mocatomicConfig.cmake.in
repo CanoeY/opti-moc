@@ -1,0 +1,15 @@
+@PACKAGE_INIT@
+
+set(mocatomic_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/../../include") 
+set(mocatomic_LIBRARY_DIRS "${CMAKE_CURRENT_LIST_DIR}/..")
+# set(mocatomic_DEFINITIONS "@PACKAGE_DEFINITIONS@")
+
+# 导出包含目录变量 
+set(mocatomic_INCLUDE_DIRS ${mocatomic_INCLUDE_DIRS} CACHE INTERNAL "Include directories for mocatomic") 
+# 导出库目录变量 
+set(mocatomic_LIBRARY_DIRS ${mocatomic_LIBRARY_DIRS} CACHE INTERNAL "Library directories for mocatomic")
+
+include(CMakeFindDependencyMacro)
+include("${CMAKE_CURRENT_LIST_DIR}/mocatomicTargets.cmake")
+
+set(mocatomic_FOUND TRUE)

@@ -1,0 +1,15 @@
+@PACKAGE_INIT@
+
+set(mocopt_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/../../include") 
+set(mocopt_LIBRARY_DIRS "${CMAKE_CURRENT_LIST_DIR}/..")
+# set(mocopt_DEFINITIONS "@PACKAGE_DEFINITIONS@")
+
+# 导出包含目录变量 
+set(mocopt_INCLUDE_DIRS ${mocopt_INCLUDE_DIRS} CACHE INTERNAL "Include directories for mocopt") 
+# 导出库目录变量 
+set(mocopt_LIBRARY_DIRS ${mocopt_LIBRARY_DIRS} CACHE INTERNAL "Library directories for mocopt")
+
+include(CMakeFindDependencyMacro)
+include("${CMAKE_CURRENT_LIST_DIR}/mocoptTargets.cmake")
+
+set(mocopt_FOUND TRUE)

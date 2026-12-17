@@ -1,0 +1,18 @@
+@PACKAGE_INIT@
+
+set(cudahelp_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/../../include") 
+set(cudahelp_LIBRARY_DIRS "${CMAKE_CURRENT_LIST_DIR}/..")
+# set(cudahelp_DEFINITIONS "@PACKAGE_DEFINITIONS@")
+set(cudahelp_LIBRARIES "cudahelp")
+
+# 导出包含目录变量 
+set(cudahelp_INCLUDE_DIRS ${cudahelp_INCLUDE_DIRS} CACHE INTERNAL "Include directories for cudahelp") 
+# 导出库目录变量 
+set(cudahelp_LIBRARY_DIRS ${cudahelp_LIBRARY_DIRS} CACHE INTERNAL "Library directories for cudahelp")
+# 导出库文件变量 
+set(cudahelp_LIBRARIES ${cudahelp_LIBRARIES} CACHE INTERNAL "Libraries for cudahelp")
+
+include(CMakeFindDependencyMacro)
+include("${CMAKE_CURRENT_LIST_DIR}/cudahelpTargets.cmake")
+
+set(cudahelp_FOUND TRUE)

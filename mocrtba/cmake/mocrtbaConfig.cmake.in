@@ -1,0 +1,15 @@
+@PACKAGE_INIT@
+
+set(mocrtba_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/../../include") 
+set(mocrtba_LIBRARY_DIRS "${CMAKE_CURRENT_LIST_DIR}/..")
+# set(mocrtba_DEFINITIONS "@PACKAGE_DEFINITIONS@")
+
+# 导出包含目录变量 
+set(mocrtba_INCLUDE_DIRS ${mocrtba_INCLUDE_DIRS} CACHE INTERNAL "Include directories for mocrtba") 
+# 导出库目录变量 
+set(mocrtba_LIBRARY_DIRS ${mocrtba_LIBRARY_DIRS} CACHE INTERNAL "Library directories for mocrtba")
+
+include(CMakeFindDependencyMacro)
+include("${CMAKE_CURRENT_LIST_DIR}/mocrtbaTargets.cmake")
+
+set(mocrtba_FOUND TRUE)

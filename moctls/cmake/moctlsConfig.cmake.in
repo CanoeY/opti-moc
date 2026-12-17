@@ -1,0 +1,15 @@
+@PACKAGE_INIT@
+
+set(moctls_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/../../include") 
+set(moctls_LIBRARY_DIRS "${CMAKE_CURRENT_LIST_DIR}/..")
+# set(moctls_DEFINITIONS "@PACKAGE_DEFINITIONS@")
+
+# 导出包含目录变量 
+set(moctls_INCLUDE_DIRS ${moctls_INCLUDE_DIRS} CACHE INTERNAL "Include directories for moctls") 
+# 导出库目录变量 
+set(moctls_LIBRARY_DIRS ${moctls_LIBRARY_DIRS} CACHE INTERNAL "Library directories for moctls")
+
+include(CMakeFindDependencyMacro)
+include("${CMAKE_CURRENT_LIST_DIR}/moctlsTargets.cmake")
+
+set(moctls_FOUND TRUE)

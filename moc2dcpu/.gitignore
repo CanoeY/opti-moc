@@ -2,3 +2,11 @@ build/*
 doc/*
 vendor/*
 tests/*
+!/tests/CMakeLists.txt
+!/tests/assembly2D/
+/tests/assembly2D/*
+!/tests/assembly2D/assemble2D_singleNode.cpp
+!/tests/getopts/
+/tests/getopts/*
+!/tests/getopts/*.cpp
+!/tests/getopts/*.h
